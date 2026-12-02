@@ -4,6 +4,14 @@ A standalone **touch and controller keyboard for AYN Thor**, extracted from [Tho
 
 [Setup](docs/SETUP.md) · [Controller mapping](docs/CONTROLS.md) · [Wayfinder coexistence](docs/WAYFINDER.md) · [Build](docs/BUILD.md) · [Privacy](docs/PRIVACY.md)
 
+## Screenshots & Previews
+
+The setup image is a source-based layout illustration, not a native Android screenshot. The real keyboard capture is from Thor Tools v1.12, before standalone extraction; it illustrates the shared keyboard design, not standalone device validation. Click an image to view it at full size.
+
+<table>
+<tr><td valign="top"><a href="docs/images/setup-source-preview.jpg"><img src="docs/images/setup-source-preview.jpg" width="440" alt="Source-based standalone Thor Keyboard setup layout illustration"></a><br><b>Setup Layout Preview</b></td><td valign="top"><a href="docs/images/keyboard-bundled-v1.12.png"><img src="docs/images/keyboard-bundled-v1.12.png" width="440" alt="Earlier bundled keyboard capture with controller hints and compact QWERTY keys"></a><br><b>Shared Keyboard Design</b></td></tr>
+</table>
+
 ## Features
 
 - Opens opposite the text field: editor on top → keyboard on bottom; editor on bottom → keyboard on top.
