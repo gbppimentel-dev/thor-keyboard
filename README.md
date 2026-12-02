@@ -4,12 +4,12 @@ A standalone **touch and controller keyboard for AYN Thor**, extracted from [Tho
 
 [Setup](docs/SETUP.md) · [Controller mapping](docs/CONTROLS.md) · [Wayfinder coexistence](docs/WAYFINDER.md) · [Build](docs/BUILD.md) · [Privacy](docs/PRIVACY.md)
 
-## Screenshots & Previews
+## Screenshots
 
-The setup image is a source-based layout illustration, not a native Android screenshot. The real keyboard capture is from Thor Tools v1.12, before standalone extraction; it illustrates the shared keyboard design, not standalone device validation. Click an image to view it at full size.
+Native Android screenshots of **Thor Keyboard 1.0.0**, built from this repository. Setup was captured on AYN Thor; the standalone keyboard overlay was captured in a clean Android 13 emulator. These are running-app captures, not illustrations. Click an image to view it at full size.
 
 <table>
-<tr><td valign="top"><a href="docs/images/setup-source-preview.jpg"><img src="docs/images/setup-source-preview.jpg" width="440" alt="Source-based standalone Thor Keyboard setup layout illustration"></a><br><b>Setup Layout Preview</b></td><td valign="top"><a href="docs/images/keyboard-bundled-v1.12.png"><img src="docs/images/keyboard-bundled-v1.12.png" width="440" alt="Earlier bundled keyboard capture with controller hints and compact QWERTY keys"></a><br><b>Shared Keyboard Design</b></td></tr>
+<tr><td valign="top"><a href="docs/images/thor-keyboard-setup-native.png"><img src="docs/images/thor-keyboard-setup-native.png" width="440" alt="Standalone Thor Keyboard native setup screen running on AYN Thor"></a><br><b>Native Setup On Thor</b></td><td valign="top"><a href="docs/images/thor-keyboard-typing-native.png"><img src="docs/images/thor-keyboard-typing-native.png" width="440" alt="Actual standalone Thor Keyboard split layout running in an Android 13 emulator"></a><br><b>Standalone Keyboard Overlay</b></td></tr>
 </table>
 
 ## Features
@@ -58,7 +58,7 @@ python3 build.py
 
 Output: `dist/ThorKeyboard-debug.apk`. The app uses only Android framework APIs and bundled original sound samples.
 
-The extracted standalone package is new. It is checked by local compilation, APK signing verification and manifest/resource inspection; it has not been installed or runtime-tested as a separate package on the user's Thor. The original bundled keyboard has prior on-device use. Display IDs 0 and 4 and AYN Thor are the intended target; other devices are unvalidated.
+The extracted standalone package is new. Checks include local compilation, APK signature verification, manifest/resource inspection, opening the native setup on AYN Thor, and rendering the standalone keyboard in a clean Android 13 emulator. The temporary Thor installation was removed after capture; its original keyboard selection was retained. Full standalone dual-screen and controller acceptance on Thor remains pending. Display IDs 0 and 4 are the intended target; emulator captures do not certify other hardware.
 
 ## Reporting Issues
 
