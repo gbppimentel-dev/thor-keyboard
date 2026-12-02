@@ -15,7 +15,7 @@ A standalone **touch and controller keyboard for AYN Thor**, extracted from [Tho
 - Dark rounded keys with colored controller badges, keeping the typing layout uncluttered.
 - No prediction, account, network access, emoji service or typed-text history.
 
-## Standalone identity
+## Standalone Identity
 
 - App: **Thor Keyboard**
 - Package: `dev.gbppimentel.thorkeyboard`
@@ -24,7 +24,7 @@ A standalone **touch and controller keyboard for AYN Thor**, extracted from [Tho
 
 The standalone package has its own preferences and setup screen. It does not include Thor Tools' guide pause, focus border, app dashboard or emulator reference. It can coexist with Thor Tools, but only one Android input method is selected at a time.
 
-## Install and enable
+## Install And Enable
 
 1. [Build the APK](docs/BUILD.md) and install it.
 2. Open **Thor Keyboard**, then **Enable Thor Keyboard**.
@@ -34,13 +34,13 @@ The standalone package has its own preferences and setup screen. It does not inc
 
 Without usable overlay access, the keyboard falls back to the editor's screen. See [setup](docs/SETUP.md).
 
-## Works alongside Wayfinder
+## Works Alongside Wayfinder
 
 [Wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder) handles screen management and configurable shortcuts. Thor Keyboard supplies an Android input method. The app provides an **Open Wayfinder** shortcut, and [the integration guide](docs/WAYFINDER.md) explains the distinction between this keyboard and Wayfinder's own keyboard/trackpad deck.
 
 No Wayfinder source is copied, no upstream keyboard is replaced, and no upstream contribution or endorsement is implied.
 
-## Build and status
+## Build And Status
 
 ```sh
 export ANDROID_SDK_ROOT=/path/to/android-sdk
@@ -52,8 +52,18 @@ Output: `dist/ThorKeyboard-debug.apk`. The app uses only Android framework APIs 
 
 The extracted standalone package is new. It is checked by local compilation, APK signing verification and manifest/resource inspection; it has not been installed or runtime-tested as a separate package on the user's Thor. The original bundled keyboard has prior on-device use. Display IDs 0 and 4 and AYN Thor are the intended target; other devices are unvalidated.
 
-## Reporting issues
+## Reporting Issues
 
 Include the app version, firmware, editor display, keyboard display and whether touch or a controller triggered the issue. Do not include passwords, private typed text, signing files or device backups.
 
 See [NOTICE](NOTICE.md) for attribution and licensing status. The public source currently has no selected reuse license.
+
+## Repository Guide
+
+| Path | Purpose |
+| --- | --- |
+| [src/](src/) | Standalone Android input method |
+| [docs/SETUP.md](docs/SETUP.md) | Enable and configure the keyboard |
+| [docs/CONTROLS.md](docs/CONTROLS.md) | Touch and controller input |
+| [docs/PRIVACY.md](docs/PRIVACY.md) | Permissions and typed-data handling |
+| [docs/BUILD.md](docs/BUILD.md) | Build requirements and signing |
