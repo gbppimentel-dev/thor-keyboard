@@ -77,3 +77,7 @@ See [NOTICE](NOTICE.md) for attribution and licensing status. The public source 
 | [docs/BUILD.md](docs/BUILD.md) | Build requirements and signing |
 
 Key presses use a brief 8 ms vibration, following Android's touch-feedback setting. Physical action keys also vibrate; controller navigation does not. The remote keyboard no longer leaves a status bar over the game.
+
+## AI-Assisted Development
+
+I use AI agents and coding assistants to help build, debug, and document parts of this project. My workflow includes setting requirements, providing context and prompts, reviewing changes, and iterating on the results. Existing upstream and third-party credits still apply.
